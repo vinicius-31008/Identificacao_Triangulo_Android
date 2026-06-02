@@ -1,3 +1,3 @@
-# Identificação de tirângulos
+# Identificação de triângulos
 
 Exercicio do senai
